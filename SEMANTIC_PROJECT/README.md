@@ -1,5 +1,5 @@
-Nettoyez vos colonnes mot1, mot2 (comme vous faites déjà).
-Encodez mot1 et mot2 individuellement : par exemple via un embedding de mot (Word2Vec / FastText) ou un modèle de langue (ex : BERT) pour récupérer un vecteur.
-Combinez ces deux vecteurs (ex : concaténation, différence, produit, etc.).
-traitez la relation comme label.
-Si vous classifiez la relation : entraînez un réseau (MLP, ou un modèle Transformer léger) pour prédire la relation à partir des vecteurs combinés.
+# Version antérieure archivée — SEMANTIC_PROJECT
+
+Cette version est conservée comme archive du projet académique. Elle regroupe les premières expérimentations, notamment autour de JeuxDeMots, de Word2Vec, de la préparation des données et d’un prototype sur un petit échantillon.
+
+La version de démonstration actuelle se trouve à la racine du dépôt. Voir le [README principal](../README.md) pour la présentation du projet et les instructions de lancement.
