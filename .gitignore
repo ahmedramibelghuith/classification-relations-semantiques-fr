@@ -22,3 +22,7 @@ artifacts_relation_model/sentence_transformer/
 
 # Experimental vectorization outputs
 SEMANTIC_PROJECT_VF/artifacts/
+
+# Generated experiment logs and checkpoints
+**/bad_rows.csv
+**/checkpoint_*.json
