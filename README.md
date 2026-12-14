@@ -26,16 +26,17 @@ Le support présenté en classe est disponible ici : [Présentation du projet](p
 ├── artifacts_relation_model/     # Classifieur, encodeur et template d’inférence
 ├── presentation/
 │   └── semantic.pptx              # Support de présentation
-├── SEMANTIC_PROJECT/              # Ancienne version archivée : JDM et Word2Vec
-└── SEMANTIC_PROJECT_VF/           # Ancienne variante archivée : pipeline JDM
+├── archives/                      # Versions antérieures conservées à titre historique
+│   ├── prototype-initial-word2vec-jdm/
+│   └── variante-jdm-vf/
 ```
 
-La version située à la racine contient l’application Streamlit et ses artefacts. `SEMANTIC_PROJECT` et `SEMANTIC_PROJECT_VF` sont des **versions antérieures archivées**; elles sont conservées pour documenter l’évolution du travail et ne sont pas les versions courantes de l’application. Les caches, checkpoints et environnements de développement ne sont pas nécessaires à la démonstration.
+La version située à la racine contient l’application Streamlit et ses artefacts. `archives/` regroupe les **versions antérieures archivées**; elles sont conservées pour documenter l’évolution du travail et ne sont pas les versions courantes de l’application. Les caches, checkpoints et environnements de développement ne sont pas nécessaires à la démonstration.
 
 ## Versions antérieures archivées
 
-- **`SEMANTIC_PROJECT/`** — première version exploratoire, avec des essais JeuxDeMots, Word2Vec, des notebooks de préparation et un prototype de test sur un petit échantillon.
-- **`SEMANTIC_PROJECT_VF/`** — variante exploratoire ultérieure du pipeline JeuxDeMots, avec ses scripts, notebooks et données de travail.
+- **`archives/prototype-initial-word2vec-jdm/`** — première version exploratoire, avec des essais JeuxDeMots, Word2Vec, des notebooks de préparation et un prototype de test sur un petit échantillon.
+- **`archives/variante-jdm-vf/`** — variante exploratoire ultérieure du pipeline JeuxDeMots, avec ses scripts, notebooks et données de travail.
 
 La version de démonstration à utiliser se trouve à la racine du dépôt (`app.py`, `inference.py` et `artifacts_relation_model/`). Les dossiers archivés sont fournis à titre historique; leurs scripts ne sont pas nécessaires pour lancer cette application.
 
