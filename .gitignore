@@ -1,0 +1,24 @@
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter and IDE files
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.idea/
+**/.idea/
+
+# Local caches and generated training data
+*.sqlite
+*.sqlite3
+*.npy
+*.rar
+**/*Zone.Identifier*
+
+# Downloaded pretrained transformer weights
+artifacts_relation_model/sentence_transformer/
+
+# Experimental vectorization outputs
+SEMANTIC_PROJECT_VF/artifacts/
